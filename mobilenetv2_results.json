@@ -1,0 +1,9 @@
+{
+    "model": "MobileNetV2",
+    "accuracy": 91.58,
+    "precision": 91.85,
+    "recall": 91.58,
+    "f1_score": 91.59,
+    "inference_time_ms": 448.64,
+    "model_size_mb": 8.81
+}

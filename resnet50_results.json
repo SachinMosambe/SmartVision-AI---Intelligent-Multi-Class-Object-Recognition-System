@@ -1,0 +1,9 @@
+{
+    "model": "ResNet50",
+    "accuracy": 96.84,
+    "precision": 96.9,
+    "recall": 96.84,
+    "f1_score": 96.84,
+    "inference_time_ms": 464.11,
+    "model_size_mb": 90.13
+}

@@ -1,0 +1,26 @@
+# Ignore model weights
+*.pth
+*.pt
+*.onnx
+
+# Ignore training logs
+*.ckpt
+*.h5
+
+# Ignore PyTorch cache
+*.pkl
+*.bin
+
+# Ignore system files
+__pycache__/
+*.pyc
+.DS_Store
+
+# Ignore venv
+venv/
+env/
+.venv/
+
+# Ignore IDE configs
+.vscode/
+.idea/

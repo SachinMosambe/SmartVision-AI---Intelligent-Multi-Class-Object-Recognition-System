@@ -1,0 +1,9 @@
+{
+    "model": "VGG16",
+    "accuracy": 93.05,
+    "precision": 93.26,
+    "recall": 93.05,
+    "f1_score": 93.05,
+    "inference_time_ms": 557.02,
+    "model_size_mb": 154.22
+}

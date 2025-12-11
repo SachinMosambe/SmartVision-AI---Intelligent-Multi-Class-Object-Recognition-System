@@ -1,0 +1,9 @@
+{
+    "model": "EfficientNetB0",
+    "accuracy": 95.93,
+    "precision": 96.01,
+    "recall": 95.93,
+    "f1_score": 95.94,
+    "inference_time_ms": 487.46,
+    "model_size_mb": 18.13
+}
