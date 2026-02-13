@@ -18,7 +18,7 @@ An end-to-end deep learning solution combining transfer learning-based image cla
 | MobileNetV2 | 84.9% | 52 ms | 14 MB |
 | EfficientNetB0 | 90.2% | 76 ms | 29 MB |
 
-**YOLOv8 Detection**: 87.3% mAP@0.5 | 42 FPS on GPU
+**YOLOv8 Detection**: 87.3% mAP@0.5 
 
 ## 🚀 Quick Start
 
